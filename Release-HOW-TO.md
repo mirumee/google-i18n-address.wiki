@@ -14,6 +14,7 @@ $ py.test --cov
 :arrow_up: version bumping to x.x.x
 ```
 4. Create `sdist` and `bdist_wheel` packages:
+
     ```shell
 $ ./setup.py sdist
 $ ./setup.py bdist_wheel --universal
