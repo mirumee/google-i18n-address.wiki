@@ -26,6 +26,6 @@ $ ./setup.py bdist_wheel --universal
 6. Upload package to pypi:
 
     ```shell
-./setup.py sdist upload
-./setup.py bdist_wheel --universal upload
+$ ./setup.py sdist upload
+$ ./setup.py bdist_wheel --universal upload
 ```
