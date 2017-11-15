@@ -4,7 +4,8 @@
     `$ py.test --cov`
 3. Create new version bumping commit:
     `:arrow_up: version bumping to x.x.x`
-4. Create `sdist` and `bdist_wheel` packages: ```shell
+4. Create `sdist` and `bdist_wheel` packages:
+```shell
 $ ./setup.py sdist
 $ ./setup.py bdist_wheel --universal
 ```
@@ -13,8 +14,7 @@ $ ./setup.py bdist_wheel --universal
     2. in description list all changes,
     3. attache sdist package.
 6. Upload package to pypi:
-
-    ```shell
+```shell
 $ ./setup.py sdist upload
 $ ./setup.py bdist_wheel --universal upload
 ```
