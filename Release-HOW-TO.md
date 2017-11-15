@@ -10,9 +10,7 @@ $ py.test --cov
 ```
 3. Create new version bumping commit:
 
-    ```
-:arrow_up: version bumping to x.x.x
-```
+    ```:arrow_up: version bumping to x.x.x```
 4. Create `sdist` and `bdist_wheel` packages:
 
     ```shell
