@@ -5,7 +5,6 @@
 3. Create new version bumping commit:
     `:arrow_up: version bumping to x.x.x`
 4. Create `sdist` and `bdist_wheel` packages:
-
     ```shell
 $ ./setup.py sdist
 $ ./setup.py bdist_wheel --universal
